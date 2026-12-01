@@ -246,7 +246,7 @@ add_action('admin_head', function () {
             --winc-font-sm: 17px;
             --winc-font-lg: 18px;
             --winc-font-xl: 35px;
-            --winc-font-hero: 48px;
+            --winc-font-hero: 48px !important;
             --winc-radius: 6px;
             --winc-gap: 16px;
         }
@@ -366,10 +366,10 @@ add_action('admin_head', function () {
         }
 
         .winc-hero__plan {
-            font-size: var(--winc-font-hero);
+            font-size: var(--winc-font-hero) !important;
             font-weight: 300;
             color: var(--winc-white);
-            margin: 0 0 10px;
+            margin: 0 0 15px;
             line-height: 1.2;
         }
 
@@ -667,7 +667,7 @@ add_action('admin_head', function () {
             }
         }
     </style>
-<?php
+    <?php
 });
 
 
@@ -769,7 +769,7 @@ add_action('admin_footer-index.php', function () {
             wrap.insertBefore(row, wrap.firstChild);
         })();
     </script>
-<?php
+    <?php
 });
 
 
