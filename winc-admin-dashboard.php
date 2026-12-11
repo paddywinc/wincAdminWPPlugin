@@ -830,7 +830,7 @@ add_action('admin_menu', function () {
     add_menu_page(
         'WINC Studio',
         'WINC',
-        'manage_options',
+        'edit_others_posts', // Editors and administrators
         'winc-admin',
         'winc_admin_page',
         $icon,
@@ -1012,7 +1012,7 @@ add_action('wp_ajax_winc_register_site', function () {
 });
 
 add_action('wp_ajax_winc_auth_token', function () {
-    if (! current_user_can('manage_options')) {
+    if (! current_user_can('edit_others_posts')) {
         wp_send_json_error('Unauthorised.', 403);
     }
 
