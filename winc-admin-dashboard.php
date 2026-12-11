@@ -1077,7 +1077,7 @@ function winc_admin_page()
                     <div class="winc-hero-inner__main">
                         <h1><span style="opacity: 0.7;">Package: </span><?php echo esc_html($label); ?></h1>
                         <p><?php echo esc_html($desc); ?></p>
-                        <?php if ($level >= 2) : ?>
+                        <?php if ($level >= 1) : ?>
                             <div class="winc-actions" style="margin-top:24px;align-items:center">
                                 <button type="button" id="winc-auth-btn" class="winc-btn">Access your account &rarr;</button>
                                 <span id="winc-auth-notice" style="font-size:15px;color:var(--winc-muted)"></span>
